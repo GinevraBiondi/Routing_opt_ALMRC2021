@@ -1,0 +1,18 @@
+# ignora tutto
+*
+
+# mantieni directory
+!*/
+
+# file python
+!*.py
+
+# notebook
+!*.ipynb
+
+# modelli
+!models/
+!models/**
+
+# gitignore
+!.gitignore
